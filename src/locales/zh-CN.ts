@@ -1,0 +1,43 @@
+export default {
+  common: {
+    confirm: '确认',
+    cancel: '取消',
+    submit: '提交',
+    reset: '重置',
+    search: '搜索',
+    add: '添加',
+    edit: '编辑',
+    delete: '删除',
+    save: '保存',
+    back: '返回',
+    loading: '加载中...',
+    success: '操作成功',
+    error: '操作失败',
+  },
+  nav: {
+    home: '首页',
+    about: '关于',
+  },
+  home: {
+    title: '欢迎使用 Vue 3 最佳实践',
+    description: '这是一个基于 Vue 3 + TypeScript + Vite 的企业级项目模板',
+    counter: '计数器',
+    increment: '增加',
+    decrement: '减少',
+    reset: '重置',
+    currentCount: '当前计数',
+    doubleCount: '双倍计数',
+    isEven: '是偶数',
+    isOdd: '是奇数',
+  },
+  about: {
+    title: '关于我们',
+    description: '这是关于页面',
+  },
+  user: {
+    login: '登录',
+    logout: '退出',
+    username: '用户名',
+    password: '密码',
+  },
+}

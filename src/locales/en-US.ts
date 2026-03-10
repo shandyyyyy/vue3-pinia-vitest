@@ -1,0 +1,43 @@
+export default {
+  common: {
+    confirm: 'Confirm',
+    cancel: 'Cancel',
+    submit: 'Submit',
+    reset: 'Reset',
+    search: 'Search',
+    add: 'Add',
+    edit: 'Edit',
+    delete: 'Delete',
+    save: 'Save',
+    back: 'Back',
+    loading: 'Loading...',
+    success: 'Success',
+    error: 'Error',
+  },
+  nav: {
+    home: 'Home',
+    about: 'About',
+  },
+  home: {
+    title: 'Welcome to Vue 3 Best Practice',
+    description: 'An enterprise-level project template based on Vue 3 + TypeScript + Vite',
+    counter: 'Counter',
+    increment: 'Increment',
+    decrement: 'Decrement',
+    reset: 'Reset',
+    currentCount: 'Current Count',
+    doubleCount: 'Double Count',
+    isEven: 'Is Even',
+    isOdd: 'Is Odd',
+  },
+  about: {
+    title: 'About Us',
+    description: 'This is the about page',
+  },
+  user: {
+    login: 'Login',
+    logout: 'Logout',
+    username: 'Username',
+    password: 'Password',
+  },
+}
